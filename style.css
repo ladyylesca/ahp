@@ -1,0 +1,27 @@
+/* style.css */
+:root{
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --accent:#2266bb;
+  --muted:#666;
+  --border:#e3e6ea;
+}
+*{box-sizing:border-box;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+body{background:var(--bg);margin:0;padding:24px;color:#222}
+.container{max-width:1000px;margin:0 auto}
+h1{margin:0 0 12px;font-size:24px}
+.card{background:var(--card);border:1px solid var(--border);padding:16px;border-radius:8px;margin-bottom:16px;box-shadow:0 1px 2px rgba(0,0,0,0.03)}
+.subcard{margin-bottom:12px;padding:8px;border:1px dashed var(--border);border-radius:6px}
+.row{display:flex;gap:12px;align-items:center;margin:8px 0}
+.row label{min-width:160px}
+.row input[type="text"], .row input[type="number"]{flex:1;padding:8px;border:1px solid var(--border);border-radius:6px}
+.actions{margin-top:12px}
+button, .btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:6px;border:none;text-decoration:none;display:inline-block}
+.muted{color:var(--muted);font-size:13px;margin-top:8px}
+.matrix{width:100%;border-collapse:collapse;margin-top:8px}
+.matrix th, .matrix td{border:1px solid var(--border);padding:6px;text-align:center}
+.matrix input{width:90px;padding:6px;border:1px solid var(--border);border-radius:4px;text-align:center}
+.result{width:100%;border-collapse:collapse}
+.result th, .result td{border:1px solid var(--border);padding:8px;text-align:left}
+.result.small td{padding:6px}
+.hint{font-size:13px;color:var(--muted);margin-top:8px}
